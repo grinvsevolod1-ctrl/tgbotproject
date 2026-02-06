@@ -1,6 +1,6 @@
 host = '127.0.0.1'
 user = 'postgres'
-password = 'qazwsx2001'
+password = '5656'
 dbname = 'soardDB'
 
 dbnamem = 'models'
